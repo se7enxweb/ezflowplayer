@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<extension name="ezflowplayer">
+    <metadata>
+        <name>ezflowplayer</name>
+        <version>2.1</version>
+        <status>community</status>
+        <copyright>Copyright (C) Opencontent; Copyright (C) 2026 7x</copyright>
+        <license>as stated by the original authors</license>
+        <info_url>https://github.com/se7enxweb/ezflowplayer</info_url>
+    </metadata>
+</extension>

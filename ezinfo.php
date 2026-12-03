@@ -30,7 +30,8 @@ class ezflowplayerInfo
     static function info()
     {
         return array( 'Name' => 'eZ Flowplayer',
-                      'Version' => '0.1',
+                      'Version' => '2.1',
+                      'Official status' => 'Community Project',
                       'Copyright' => 'Copyright (C) 2009-' . date('Y') . ' Messenlien IT',
                       'License' => 'GNU General Public License v3.0'
                      );
